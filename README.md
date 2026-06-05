@@ -1,4 +1,4 @@
-# AI-Powered Research Paper Recommendation System
+# AI-Powered Research Paper Recommender System
 
 ## project Overview
 This project recommends relevant research papers using natural Language Processing(NLP)
